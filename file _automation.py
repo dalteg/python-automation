@@ -60,11 +60,11 @@ video_extensions = [".webm", ".mpg", ".mp2", ".mpeg", ".mpe", ".mpv", ".ogg",
 # ? supported Audio types
 audio_extensions = [".m4a", ".flac", ".mp3", ".wav", ".wma", ".aac"]
 # ? supported Document types
-document_extensions = [".doc", ".docx", ".odt", ".ppt", ".pptx"]
+document_extensions = [ ".docx", ".odt", ".ppt", ".pptx"]
 # excel  files  to move  to a  different  folder in  documents
 document_extensions_excel = [".xls", ".xlsx"]
 # pdf  files  to moeve  to a diff  folder in  documents
-document_extensions_pdf = [".pdf"]
+document_extensions_pdf = [".pdf", ".doc"]
 
 
 
